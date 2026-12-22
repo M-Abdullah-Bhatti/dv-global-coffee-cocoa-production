@@ -7,9 +7,10 @@ This directory provides an index of the AI conversations used during the project
 
 ## Conversation Index
 
-| Phase | Conversation | Purpose | Full conversation |
-| --- | --- | --- | --- |
-| Step 0 — Project initialization | 00 — Project Setup and Learning Agreement | Project feasibility, research question selection and review of the Personal Learning Agreement | [View conversation](https://chatgpt.com/share/6b29a16b-faac-83eb-a971-ed0cc9efe551) |
+| Phase                                       | Conversation                              | Purpose                                                                                        | Full conversation                                                                   |
+| ------------------------------------------- | ----------------------------------------- | ---------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| Step 0 — Project initialization             | 00 — Project Setup and Learning Agreement | Project feasibility, research question selection and review of the Personal Learning Agreement | [View conversation](https://chatgpt.com/share/6b29a16b-faac-83eb-a971-ed0cc9efe551) |
+| Step 1 — Find and explore (Roadmap Step 02) | 01 — Find and Explore FAOSTAT Data        | Dataset source and licence verification, metadata review and preliminary data exploration      | [View conversation](https://chatgpt.com/share/6b2b033c-cca4-83ed-839a-6ff53585d0e6) |
 
 ## Record Keeping
 
