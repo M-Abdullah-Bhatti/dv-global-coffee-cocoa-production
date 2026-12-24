@@ -4,7 +4,7 @@
 **Course:** Data Visualization 2026/27  
 **Phase:** Analyze  
 **Course reference:** Module 6 — Analyze  
-**Status:** Revised methodology — selected decisions confirmed; implementation and verification pending
+**Status:** Analysis implemented and executed. Personal independent verification and final interpretation are in progress.
 
 ## 1. Dataset and analytical scope
 
