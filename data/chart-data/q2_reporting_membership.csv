@@ -1,0 +1,147 @@
+area_code,item_code,crop,area,valid_years,reference_years,consistent_member
+024,01610,"Coffee, green",Angola,25,25,True
+024,01640,Cocoa beans,Angola,25,25,True
+068,01610,"Coffee, green",Bolivia (Plurinational State of),25,25,True
+068,01640,Cocoa beans,Bolivia (Plurinational State of),25,25,True
+076,01610,"Coffee, green",Brazil,25,25,True
+076,01640,Cocoa beans,Brazil,25,25,True
+084,01610,"Coffee, green",Belize,25,25,True
+084,01640,Cocoa beans,Belize,25,25,True
+090,01640,Cocoa beans,Solomon Islands,25,25,True
+104,01610,"Coffee, green",Myanmar,25,25,True
+108,01610,"Coffee, green",Burundi,25,25,True
+116,01610,"Coffee, green",Cambodia,25,25,True
+120,01610,"Coffee, green",Cameroon,25,25,True
+120,01640,Cocoa beans,Cameroon,25,25,True
+132,01610,"Coffee, green",Cabo Verde,14,25,False
+140,01610,"Coffee, green",Central African Republic,25,25,True
+140,01640,Cocoa beans,Central African Republic,25,25,True
+144,01610,"Coffee, green",Sri Lanka,25,25,True
+144,01640,Cocoa beans,Sri Lanka,25,25,True
+156,01610,"Coffee, green","China, mainland",25,25,True
+158,01610,"Coffee, green","China, Taiwan Province of",25,25,True
+170,01610,"Coffee, green",Colombia,25,25,True
+170,01640,Cocoa beans,Colombia,25,25,True
+174,01610,"Coffee, green",Comoros,25,25,True
+174,01640,Cocoa beans,Comoros,25,25,True
+178,01610,"Coffee, green",Congo,25,25,True
+178,01640,Cocoa beans,Congo,25,25,True
+180,01610,"Coffee, green",Democratic Republic of the Congo,25,25,True
+180,01640,Cocoa beans,Democratic Republic of the Congo,25,25,True
+184,01610,"Coffee, green",Cook Islands,25,25,True
+188,01610,"Coffee, green",Costa Rica,25,25,True
+188,01640,Cocoa beans,Costa Rica,25,25,True
+192,01610,"Coffee, green",Cuba,25,25,True
+192,01640,Cocoa beans,Cuba,25,25,True
+204,01610,"Coffee, green",Benin,25,25,True
+204,01640,Cocoa beans,Benin,11,25,False
+212,01610,"Coffee, green",Dominica,25,25,True
+212,01640,Cocoa beans,Dominica,25,25,True
+214,01610,"Coffee, green",Dominican Republic,25,25,True
+214,01640,Cocoa beans,Dominican Republic,25,25,True
+218,01610,"Coffee, green",Ecuador,25,25,True
+218,01640,Cocoa beans,Ecuador,25,25,True
+222,01610,"Coffee, green",El Salvador,25,25,True
+222,01640,Cocoa beans,El Salvador,25,25,True
+226,01610,"Coffee, green",Equatorial Guinea,25,25,True
+226,01640,Cocoa beans,Equatorial Guinea,25,25,True
+231,01610,"Coffee, green",Ethiopia,25,25,True
+242,01610,"Coffee, green",Fiji,25,25,True
+242,01640,Cocoa beans,Fiji,25,25,True
+258,01610,"Coffee, green",French Polynesia,25,25,True
+266,01610,"Coffee, green",Gabon,25,25,True
+266,01640,Cocoa beans,Gabon,25,25,True
+288,01610,"Coffee, green",Ghana,25,25,True
+288,01640,Cocoa beans,Ghana,25,25,True
+308,01640,Cocoa beans,Grenada,25,25,True
+312,01610,"Coffee, green",Guadeloupe,7,25,False
+312,01640,Cocoa beans,Guadeloupe,1,25,False
+320,01610,"Coffee, green",Guatemala,25,25,True
+320,01640,Cocoa beans,Guatemala,25,25,True
+324,01610,"Coffee, green",Guinea,25,25,True
+324,01640,Cocoa beans,Guinea,25,25,True
+328,01610,"Coffee, green",Guyana,25,25,True
+328,01640,Cocoa beans,Guyana,25,25,True
+332,01610,"Coffee, green",Haiti,25,25,True
+332,01640,Cocoa beans,Haiti,25,25,True
+340,01610,"Coffee, green",Honduras,25,25,True
+340,01640,Cocoa beans,Honduras,25,25,True
+356,01610,"Coffee, green",India,25,25,True
+356,01640,Cocoa beans,India,25,25,True
+360,01610,"Coffee, green",Indonesia,25,25,True
+360,01640,Cocoa beans,Indonesia,25,25,True
+384,01610,"Coffee, green",Côte d'Ivoire,25,25,True
+384,01640,Cocoa beans,Côte d'Ivoire,25,25,True
+388,01610,"Coffee, green",Jamaica,25,25,True
+388,01640,Cocoa beans,Jamaica,25,25,True
+404,01610,"Coffee, green",Kenya,25,25,True
+418,01610,"Coffee, green",Lao People's Democratic Republic,25,25,True
+430,01610,"Coffee, green",Liberia,25,25,True
+430,01640,Cocoa beans,Liberia,25,25,True
+450,01610,"Coffee, green",Madagascar,25,25,True
+450,01640,Cocoa beans,Madagascar,25,25,True
+454,01610,"Coffee, green",Malawi,25,25,True
+458,01610,"Coffee, green",Malaysia,25,25,True
+458,01640,Cocoa beans,Malaysia,25,25,True
+474,01610,"Coffee, green",Martinique,7,25,False
+474,01640,Cocoa beans,Martinique,0,25,False
+480,01610,"Coffee, green",Mauritius,0,25,False
+484,01610,"Coffee, green",Mexico,25,25,True
+484,01640,Cocoa beans,Mexico,25,25,True
+508,01610,"Coffee, green",Mozambique,25,25,True
+524,01610,"Coffee, green",Nepal,25,25,True
+540,01610,"Coffee, green",New Caledonia,25,25,True
+548,01610,"Coffee, green",Vanuatu,25,25,True
+548,01640,Cocoa beans,Vanuatu,25,25,True
+558,01610,"Coffee, green",Nicaragua,24,25,False
+558,01640,Cocoa beans,Nicaragua,24,25,False
+566,01610,"Coffee, green",Nigeria,25,25,True
+566,01640,Cocoa beans,Nigeria,25,25,True
+583,01640,Cocoa beans,Micronesia (Federated States of),25,25,True
+591,01610,"Coffee, green",Panama,25,25,True
+591,01640,Cocoa beans,Panama,25,25,True
+598,01610,"Coffee, green",Papua New Guinea,25,25,True
+598,01640,Cocoa beans,Papua New Guinea,25,25,True
+600,01610,"Coffee, green",Paraguay,25,25,True
+604,01610,"Coffee, green",Peru,25,25,True
+604,01640,Cocoa beans,Peru,25,25,True
+608,01610,"Coffee, green",Philippines,25,25,True
+608,01640,Cocoa beans,Philippines,25,25,True
+626,01610,"Coffee, green",Timor-Leste,25,25,True
+626,01640,Cocoa beans,Timor-Leste,25,25,True
+630,01610,"Coffee, green",Puerto Rico,25,25,True
+646,01610,"Coffee, green",Rwanda,25,25,True
+662,01610,"Coffee, green",Saint Lucia,0,25,False
+662,01640,Cocoa beans,Saint Lucia,25,25,True
+670,01610,"Coffee, green",Saint Vincent and the Grenadines,25,25,True
+670,01640,Cocoa beans,Saint Vincent and the Grenadines,25,25,True
+678,01610,"Coffee, green",Sao Tome and Principe,25,25,True
+678,01640,Cocoa beans,Sao Tome and Principe,25,25,True
+682,01610,"Coffee, green",Saudi Arabia,2,25,False
+694,01610,"Coffee, green",Sierra Leone,25,25,True
+694,01640,Cocoa beans,Sierra Leone,25,25,True
+704,01610,"Coffee, green",Viet Nam,25,25,True
+704,01640,Cocoa beans,Viet Nam,6,25,False
+716,01610,"Coffee, green",Zimbabwe,25,25,True
+724,01610,"Coffee, green",Spain,0,25,False
+740,01610,"Coffee, green",Suriname,25,25,True
+740,01640,Cocoa beans,Suriname,25,25,True
+764,01610,"Coffee, green",Thailand,25,25,True
+764,01640,Cocoa beans,Thailand,25,25,True
+768,01610,"Coffee, green",Togo,25,25,True
+768,01640,Cocoa beans,Togo,25,25,True
+776,01610,"Coffee, green",Tonga,25,25,True
+776,01640,Cocoa beans,Tonga,0,25,False
+780,01610,"Coffee, green",Trinidad and Tobago,25,25,True
+780,01640,Cocoa beans,Trinidad and Tobago,25,25,True
+800,01610,"Coffee, green",Uganda,25,25,True
+800,01640,Cocoa beans,Uganda,25,25,True
+834,01610,"Coffee, green",United Republic of Tanzania,25,25,True
+834,01640,Cocoa beans,United Republic of Tanzania,25,25,True
+840,01610,"Coffee, green",United States of America,25,25,True
+862,01610,"Coffee, green",Venezuela (Bolivarian Republic of),25,25,True
+862,01640,Cocoa beans,Venezuela (Bolivarian Republic of),25,25,True
+882,01610,"Coffee, green",Samoa,25,25,True
+882,01640,Cocoa beans,Samoa,25,25,True
+887,01610,"Coffee, green",Yemen,25,25,True
+894,01610,"Coffee, green",Zambia,25,25,True

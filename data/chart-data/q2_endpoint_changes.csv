@@ -1,0 +1,5 @@
+crop,strategy,production_2000_t,production_2024_t,absolute_change_t,percentage_change_pct,percentage_status
+Cocoa beans,all_available,3338446.71,5223195.6,1884748.8899999997,56.4558626727338,defined
+Cocoa beans,consistent_group,3338096.71,5221695.6,1883598.8899999997,56.42733131000269,defined
+"Coffee, green",all_available,7498777.21,11133143.040000001,3634365.830000001,48.4661129170952,defined
+"Coffee, green",consistent_group,7416496.21,11132369.040000001,3715872.830000001,50.10280764371888,defined

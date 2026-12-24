@@ -1,0 +1,147 @@
+area_code,item_code,area,crop,year,value,valid_value,status,flag,flag_description,note,unit,reported_zero,element_code,domain_code,value_text,_merge,total_reported_t,production_share_pct,production_rank,ranking_status
+024,01640,Angola,Cocoa beans,2024,464.93,464.93,valid,E,Estimated value,,t,False,5510,QCL,464.93,both,5223195.6,0.008901255775295875,40,ranked
+024,01610,Angola,"Coffee, green",2024,7584.0,7584.0,valid,A,Official value,,t,False,5510,QCL,7584.0,both,11133143.040000001,0.06812092481657363,37,ranked
+084,01640,Belize,Cocoa beans,2024,225.0,225.0,valid,A,Official value,,t,False,5510,QCL,225.0,both,5223195.6,0.004307707718240535,46,ranked
+084,01610,Belize,"Coffee, green",2024,89.57,89.57,valid,E,Estimated value,,t,False,5510,QCL,89.57,both,11133143.040000001,0.0008045347093645173,67,ranked
+204,01640,Benin,Cocoa beans,2024,,,missing_measurement,M,Missing value; data cannot exist,,t,False,5510,QCL,,both,5223195.6,,,missing_measurement
+204,01610,Benin,"Coffee, green",2024,55.13,55.13,valid,E,Estimated value,,t,False,5510,QCL,55.13,both,11133143.040000001,0.0004951881045803935,68,ranked
+068,01640,Bolivia (Plurinational State of),Cocoa beans,2024,5825.18,5825.18,valid,A,Official value,,t,False,5510,QCL,5825.18,both,5223195.6,0.1115252126495129,26,ranked
+068,01610,Bolivia (Plurinational State of),"Coffee, green",2024,23063.65,23063.65,valid,A,Official value,,t,False,5510,QCL,23063.65,both,11133143.040000001,0.2071620737929547,29,ranked
+076,01640,Brazil,Cocoa beans,2024,297509.0,297509.0,valid,A,Official value,,t,False,5510,QCL,297509.0,both,5223195.6,5.695919180204548,7,ranked
+076,01610,Brazil,"Coffee, green",2024,3387724.0,3387724.0,valid,A,Official value,,t,False,5510,QCL,3387724.0,both,11133143.040000001,30.429178784718097,1,ranked
+108,01610,Burundi,"Coffee, green",2024,6900.0,6900.0,valid,X,Value from external organization,Unofficial figure,t,False,5510,QCL,6900.0,both,11133143.040000001,0.061977107230268724,38,ranked
+132,01610,Cabo Verde,"Coffee, green",2024,14.0,14.0,valid,A,Official value,,t,False,5510,QCL,14.0,both,11133143.040000001,0.00012575065235126987,72,ranked
+116,01610,Cambodia,"Coffee, green",2024,362.68,362.68,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,362.68,both,11133143.040000001,0.003257660471054183,61,ranked
+120,01640,Cameroon,Cocoa beans,2024,320000.0,320000.0,valid,X,Value from external organization,Unofficial figure,t,False,5510,QCL,320000.0,both,5223195.6,6.126517643719872,6,ranked
+120,01610,Cameroon,"Coffee, green",2024,29774.37,29774.37,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,29774.37,both,11133143.040000001,0.26743903220343423,25,ranked
+140,01640,Central African Republic,Cocoa beans,2024,135.72,135.72,valid,E,Estimated value,,t,False,5510,QCL,135.72,both,5223195.6,0.0025984092956426908,51,ranked
+140,01610,Central African Republic,"Coffee, green",2024,324922.99,324922.99,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,324922.99,both,11133143.040000001,2.9185198540303667,9,ranked
+156,01610,"China, mainland","Coffee, green",2024,114000.0,114000.0,valid,X,Value from external organization,Unofficial figure,t,False,5510,QCL,114000.0,both,11133143.040000001,1.0239695977174832,15,ranked
+158,01610,"China, Taiwan Province of","Coffee, green",2024,951.29,951.29,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,951.29,both,11133143.040000001,0.00854466700537425,51,ranked
+170,01640,Colombia,Cocoa beans,2024,67678.0,67678.0,valid,A,Official value,,t,False,5510,QCL,67678.0,both,5223195.6,1.2957201909114797,10,ranked
+170,01610,Colombia,"Coffee, green",2024,839846.69,839846.69,valid,A,Official value,,t,False,5510,QCL,839846.69,both,11133143.040000001,7.543662081611051,3,ranked
+174,01640,Comoros,Cocoa beans,2024,43.68,43.68,valid,E,Estimated value,,t,False,5510,QCL,43.68,both,5223195.6,0.0008362696583677625,54,ranked
+174,01610,Comoros,"Coffee, green",2024,142.1,142.1,valid,E,Estimated value,,t,False,5510,QCL,142.1,both,11133143.040000001,0.0012763691213653892,65,ranked
+178,01640,Congo,Cocoa beans,2024,15000.0,15000.0,valid,X,Value from external organization,Unofficial figure,t,False,5510,QCL,15000.0,both,5223195.6,0.287180514549369,22,ranked
+178,01610,Congo,"Coffee, green",2024,3177.37,3177.37,valid,E,Estimated value,,t,False,5510,QCL,3177.37,both,11133143.040000001,0.028539739304382455,47,ranked
+184,01610,Cook Islands,"Coffee, green",2024,0.37,0.37,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,0.37,both,11133143.040000001,3.32341009785499e-06,78,ranked
+188,01640,Costa Rica,Cocoa beans,2024,1000.0,1000.0,valid,X,Value from external organization,Unofficial figure,t,False,5510,QCL,1000.0,both,5223195.6,0.0191453676366246,35,ranked
+188,01610,Costa Rica,"Coffee, green",2024,62153.98,62153.98,valid,A,Official value,,t,False,5510,QCL,62153.98,both,11133143.040000001,0.5582788236591273,20,ranked
+384,01640,Côte d'Ivoire,Cocoa beans,2024,1890442.0,1890442.0,valid,A,Official value,,t,False,5510,QCL,1890442.0,both,5223195.6,36.19320708571588,1,ranked
+384,01610,Côte d'Ivoire,"Coffee, green",2024,72133.0,72133.0,valid,A,Official value,,t,False,5510,QCL,72133.0,both,11133143.040000001,0.6479122718610107,17,ranked
+192,01640,Cuba,Cocoa beans,2024,1463.13,1463.13,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,1463.13,both,5223195.6,0.02801216175017455,33,ranked
+192,01610,Cuba,"Coffee, green",2024,6000.0,6000.0,valid,X,Value from external organization,Unofficial figure,t,False,5510,QCL,6000.0,both,11133143.040000001,0.0538931367219728,41,ranked
+180,01640,Democratic Republic of the Congo,Cocoa beans,2024,50000.0,50000.0,valid,X,Value from external organization,Unofficial figure,t,False,5510,QCL,50000.0,both,5223195.6,0.95726838183123,13,ranked
+180,01610,Democratic Republic of the Congo,"Coffee, green",2024,65701.24,65701.24,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,65701.24,both,11133143.040000001,0.5901409850205248,18,ranked
+212,01640,Dominica,Cocoa beans,2024,1000.0,1000.0,valid,X,Value from external organization,Unofficial figure,t,False,5510,QCL,1000.0,both,5223195.6,0.0191453676366246,36,ranked
+212,01610,Dominica,"Coffee, green",2024,361.65,361.65,valid,E,Estimated value,,t,False,5510,QCL,361.65,both,11133143.040000001,0.003248408815916911,62,ranked
+214,01640,Dominican Republic,Cocoa beans,2024,57461.0,57461.0,valid,A,Official value,,t,False,5510,QCL,57461.0,both,5223195.6,1.1001119697680861,11,ranked
+214,01610,Dominican Republic,"Coffee, green",2024,24838.0,24838.0,valid,A,Official value,,t,False,5510,QCL,24838.0,both,11133143.040000001,0.22309962165006006,28,ranked
+218,01640,Ecuador,Cocoa beans,2024,403698.83,403698.83,valid,A,Official value,,t,False,5510,QCL,403698.83,both,5223195.6,7.728962514825216,4,ranked
+218,01610,Ecuador,"Coffee, green",2024,5465.05,5465.05,valid,A,Official value,,t,False,5510,QCL,5465.05,both,11133143.040000001,0.04908811447373625,42,ranked
+222,01640,El Salvador,Cocoa beans,2024,370.06,370.06,valid,E,Estimated value,,t,False,5510,QCL,370.06,both,5223195.6,0.007084934747609299,42,ranked
+222,01610,El Salvador,"Coffee, green",2024,28487.64,28487.64,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,28487.64,both,11133143.040000001,0.25588137956772355,26,ranked
+226,01640,Equatorial Guinea,Cocoa beans,2024,600.0,600.0,valid,X,Value from external organization,Unofficial figure,t,False,5510,QCL,600.0,both,5223195.6,0.01148722058197476,37,ranked
+226,01610,Equatorial Guinea,"Coffee, green",2024,4034.35,4034.35,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,4034.35,both,11133143.040000001,0.03623729602238183,45,ranked
+231,01610,Ethiopia,"Coffee, green",2024,575696.18,575696.18,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,575696.18,both,11133143.040000001,5.171012156509578,5,ranked
+242,01640,Fiji,Cocoa beans,2024,215.9,215.9,valid,A,Official value,,t,False,5510,QCL,215.9,both,5223195.6,0.004133484872747251,47,ranked
+242,01610,Fiji,"Coffee, green",2024,14.23,14.23,valid,E,Estimated value,,t,False,5510,QCL,14.23,both,11133143.040000001,0.00012781655592561218,71,ranked
+258,01610,French Polynesia,"Coffee, green",2024,21.98,21.98,valid,E,Estimated value,,t,False,5510,QCL,21.98,both,11133143.040000001,0.0001974285241914937,69,ranked
+266,01640,Gabon,Cocoa beans,2024,100.0,100.0,valid,X,Value from external organization,Unofficial figure,t,False,5510,QCL,100.0,both,5223195.6,0.0019145367636624602,53,ranked
+266,01610,Gabon,"Coffee, green",2024,103.97,103.97,valid,E,Estimated value,,t,False,5510,QCL,103.97,both,11133143.040000001,0.0009338782374972521,66,ranked
+288,01640,Ghana,Cocoa beans,2024,530000.0,530000.0,valid,X,Value from external organization,Unofficial figure,t,False,5510,QCL,530000.0,both,5223195.6,10.147044847411038,3,ranked
+288,01610,Ghana,"Coffee, green",2024,736.0,736.0,valid,E,Estimated value,,t,False,5510,QCL,736.0,both,11133143.040000001,0.00661089143789533,55,ranked
+308,01640,Grenada,Cocoa beans,2024,203.0,203.0,valid,A,Official value,,t,False,5510,QCL,203.0,both,5223195.6,0.003886509630234794,48,ranked
+312,01640,Guadeloupe,Cocoa beans,2024,,,absent_record,,,,,False,,,,left_only,5223195.6,,,absent_record
+312,01610,Guadeloupe,"Coffee, green",2024,,,absent_record,,,,,False,,,,left_only,11133143.040000001,,,absent_record
+320,01640,Guatemala,Cocoa beans,2024,11700.7,11700.7,valid,E,Estimated value,,t,False,5510,QCL,11700.7,both,5223195.6,0.22401420310585346,24,ranked
+320,01610,Guatemala,"Coffee, green",2024,224860.0,224860.0,valid,A,Official value,,t,False,5510,QCL,224860.0,both,11133143.040000001,2.0197351205504677,11,ranked
+324,01640,Guinea,Cocoa beans,2024,24221.57,24221.57,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,24221.57,both,5223195.6,0.4637308623862373,20,ranked
+324,01610,Guinea,"Coffee, green",2024,174847.18,174847.18,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,174847.18,both,11133143.040000001,1.5705104961985648,14,ranked
+328,01640,Guyana,Cocoa beans,2024,487.74,487.74,valid,E,Estimated value,,t,False,5510,QCL,487.74,both,5223195.6,0.009337961611087282,38,ranked
+328,01610,Guyana,"Coffee, green",2024,151.0,151.0,valid,A,Official value,,t,False,5510,QCL,151.0,both,11133143.040000001,0.0013563106075029823,64,ranked
+332,01640,Haiti,Cocoa beans,2024,3000.0,3000.0,valid,X,Value from external organization,Unofficial figure,t,False,5510,QCL,3000.0,both,5223195.6,0.0574361029098738,29,ranked
+332,01610,Haiti,"Coffee, green",2024,4371.49,4371.49,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,4371.49,both,11133143.040000001,0.03926555137478948,44,ranked
+340,01640,Honduras,Cocoa beans,2024,2000.0,2000.0,valid,X,Value from external organization,Unofficial figure,t,False,5510,QCL,2000.0,both,5223195.6,0.0382907352732492,30,ranked
+340,01610,Honduras,"Coffee, green",2024,324015.02,324015.02,valid,A,Official value,,t,False,5510,QCL,324015.02,both,11133143.040000001,2.9103642954721254,10,ranked
+356,01640,India,Cocoa beans,2024,30388.0,30388.0,valid,A,Official value,,t,False,5510,QCL,30388.0,both,5223195.6,0.5817894317417484,15,ranked
+356,01610,India,"Coffee, green",2024,363000.0,363000.0,valid,A,Official value,,t,False,5510,QCL,363000.0,both,11133143.040000001,3.260534771679355,7,ranked
+360,01640,Indonesia,Cocoa beans,2024,632702.0,632702.0,valid,A,Official value,,t,False,5510,QCL,632702.0,both,5223195.6,12.113312394427657,2,ranked
+360,01610,Indonesia,"Coffee, green",2024,807578.0,807578.0,valid,A,Official value,,t,False,5510,QCL,807578.0,both,11133143.040000001,7.25381859460956,4,ranked
+388,01640,Jamaica,Cocoa beans,2024,201.0,201.0,valid,A,Official value,,t,False,5510,QCL,201.0,both,5223195.6,0.003848218894961544,49,ranked
+388,01610,Jamaica,"Coffee, green",2024,6521.0,6521.0,valid,A,Official value,,t,False,5510,QCL,6521.0,both,11133143.040000001,0.05857285742733078,39,ranked
+404,01610,Kenya,"Coffee, green",2024,49500.0,49500.0,valid,A,Official value,,t,False,5510,QCL,49500.0,both,11133143.040000001,0.4446183779562757,24,ranked
+418,01610,Lao People's Democratic Republic,"Coffee, green",2024,174900.0,174900.0,valid,A,Official value,,t,False,5510,QCL,174900.0,both,11133143.040000001,1.5709849354455074,13,ranked
+430,01640,Liberia,Cocoa beans,2024,30000.0,30000.0,valid,X,Value from external organization,Unofficial figure,t,False,5510,QCL,30000.0,both,5223195.6,0.574361029098738,16,ranked
+430,01610,Liberia,"Coffee, green",2024,653.22,653.22,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,653.22,both,11133143.040000001,0.00586734579492118,56,ranked
+450,01640,Madagascar,Cocoa beans,2024,21000.0,21000.0,valid,X,Value from external organization,Unofficial figure,t,False,5510,QCL,21000.0,both,5223195.6,0.4020527203691166,21,ranked
+450,01610,Madagascar,"Coffee, green",2024,49561.4,49561.4,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,49561.4,both,11133143.040000001,0.4451698843887305,23,ranked
+454,01610,Malawi,"Coffee, green",2024,11223.46,11223.46,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,11223.46,both,11133143.040000001,0.10081124404559881,33,ranked
+458,01640,Malaysia,Cocoa beans,2024,445.0,445.0,valid,A,Official value,,t,False,5510,QCL,445.0,both,5223195.6,0.008519688598297947,41,ranked
+458,01610,Malaysia,"Coffee, green",2024,2861.29,2861.29,valid,A,Official value,,t,False,5510,QCL,2861.29,both,11133143.040000001,0.02570064886186893,48,ranked
+474,01640,Martinique,Cocoa beans,2024,,,absent_record,,,,,False,,,,left_only,5223195.6,,,absent_record
+474,01610,Martinique,"Coffee, green",2024,,,absent_record,,,,,False,,,,left_only,11133143.040000001,,,absent_record
+480,01610,Mauritius,"Coffee, green",2024,,,missing_measurement,M,Missing value; data cannot exist,,t,False,5510,QCL,,both,11133143.040000001,,,missing_measurement
+484,01640,Mexico,Cocoa beans,2024,28447.64,28447.64,valid,A,Official value,,t,False,5510,QCL,28447.64,both,5223195.6,0.5446405261943474,18,ranked
+484,01610,Mexico,"Coffee, green",2024,194470.0,194470.0,valid,E,Estimated value,,t,False,5510,QCL,194470.0,both,11133143.040000001,1.7467663830536753,12,ranked
+583,01640,Micronesia (Federated States of),Cocoa beans,2024,31.08,31.08,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,31.08,both,5223195.6,0.0005950380261462926,55,ranked
+508,01610,Mozambique,"Coffee, green",2024,803.7,803.7,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,803.7,both,11133143.040000001,0.007218985663908258,52,ranked
+104,01610,Myanmar,"Coffee, green",2024,8903.66,8903.66,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,8903.66,both,11133143.040000001,0.07997436095099339,35,ranked
+524,01610,Nepal,"Coffee, green",2024,501.3,501.3,valid,A,Official value,,t,False,5510,QCL,501.3,both,11133143.040000001,0.004502771573120828,59,ranked
+540,01610,New Caledonia,"Coffee, green",2024,1.01,1.01,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,1.01,both,11133143.040000001,9.072011348198755e-06,77,ranked
+558,01640,Nicaragua,Cocoa beans,2024,,,absent_record,,,,,False,,,,left_only,5223195.6,,,absent_record
+558,01610,Nicaragua,"Coffee, green",2024,,,absent_record,,,,,False,,,,left_only,11133143.040000001,,,absent_record
+566,01640,Nigeria,Cocoa beans,2024,350000.0,350000.0,valid,X,Value from external organization,Unofficial figure,t,False,5510,QCL,350000.0,both,5223195.6,6.700878672818609,5,ranked
+566,01610,Nigeria,"Coffee, green",2024,1808.66,1808.66,valid,E,Estimated value,,t,False,5510,QCL,1808.66,both,11133143.040000001,0.016245726777260557,50,ranked
+591,01640,Panama,Cocoa beans,2024,291.0,291.0,valid,A,Official value,,t,False,5510,QCL,291.0,both,5223195.6,0.0055713019822577585,43,ranked
+591,01610,Panama,"Coffee, green",2024,6318.02,6318.02,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,6318.02,both,11133143.040000001,0.05674965261202645,40,ranked
+598,01640,Papua New Guinea,Cocoa beans,2024,45000.0,45000.0,valid,X,Value from external organization,Unofficial figure,t,False,5510,QCL,45000.0,both,5223195.6,0.861541543648107,14,ranked
+598,01610,Papua New Guinea,"Coffee, green",2024,50400.0,50400.0,valid,X,Value from external organization,Unofficial figure,t,False,5510,QCL,50400.0,both,11133143.040000001,0.4527023484645716,22,ranked
+600,01610,Paraguay,"Coffee, green",2024,363.19,363.19,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,363.19,both,11133143.040000001,0.0032622413876755504,60,ranked
+604,01640,Peru,Cocoa beans,2024,157252.5,157252.5,valid,A,Official value,,t,False,5510,QCL,157252.5,both,5223195.6,3.01065692427831,8,ranked
+604,01610,Peru,"Coffee, green",2024,358993.78,358993.78,valid,A,Official value,,t,False,5510,QCL,358993.78,both,11133143.040000001,3.2245501446463045,8,ranked
+608,01640,Philippines,Cocoa beans,2024,10843.53,10843.53,valid,A,Official value,,t,False,5510,QCL,10843.53,both,5223195.6,0.20760336832876797,25,ranked
+608,01610,Philippines,"Coffee, green",2024,64000.0,64000.0,valid,E,Estimated value,,t,False,5510,QCL,64000.0,both,11133143.040000001,0.5748601250343766,19,ranked
+630,01610,Puerto Rico,"Coffee, green",2024,635.99,635.99,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,635.99,both,11133143.040000001,0.005712582670634581,57,ranked
+646,01610,Rwanda,"Coffee, green",2024,17839.78,17839.78,valid,A,Official value,,t,False,5510,QCL,17839.78,both,11133143.040000001,0.16024028377165264,31,ranked
+662,01640,Saint Lucia,Cocoa beans,2024,16.6,16.6,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,16.6,both,5223195.6,0.0003178131027679684,56,ranked
+662,01610,Saint Lucia,"Coffee, green",2024,,,missing_measurement,M,Missing value; data cannot exist,,t,False,5510,QCL,,both,11133143.040000001,,,missing_measurement
+670,01640,Saint Vincent and the Grenadines,Cocoa beans,2024,230.92,230.92,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,230.92,both,5223195.6,0.004421048294649352,45,ranked
+670,01610,Saint Vincent and the Grenadines,"Coffee, green",2024,189.99,189.99,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,189.99,both,11133143.040000001,0.001706526174301269,63,ranked
+882,01640,Samoa,Cocoa beans,2024,482.72,482.72,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,482.72,both,5223195.6,0.009241851865551426,39,ranked
+882,01610,Samoa,"Coffee, green",2024,11.79,11.79,valid,E,Estimated value,,t,False,5510,QCL,11.79,both,11133143.040000001,0.00010590001365867655,74,ranked
+678,01640,Sao Tome and Principe,Cocoa beans,2024,4000.0,4000.0,valid,X,Value from external organization,Unofficial figure,t,False,5510,QCL,4000.0,both,5223195.6,0.0765814705464984,28,ranked
+678,01610,Sao Tome and Principe,"Coffee, green",2024,7.27,7.27,valid,E,Estimated value,,t,False,5510,QCL,7.27,both,11133143.040000001,6.530051732812371e-05,75,ranked
+682,01610,Saudi Arabia,"Coffee, green",2024,760.0,760.0,valid,E,Estimated value,,t,False,5510,QCL,760.0,both,11133143.040000001,0.0068264639847832225,53,ranked
+694,01640,Sierra Leone,Cocoa beans,2024,93749.6,93749.6,valid,A,Official value,,t,False,5510,QCL,93749.6,both,5223195.6,1.7948705577865014,9,ranked
+694,01610,Sierra Leone,"Coffee, green",2024,2208.05,2208.05,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,2208.05,both,11133143.040000001,0.019833123423158676,49,ranked
+090,01640,Solomon Islands,Cocoa beans,2024,4200.0,4200.0,valid,X,Value from external organization,Unofficial figure,t,False,5510,QCL,4200.0,both,5223195.6,0.08041054407382332,27,ranked
+724,01610,Spain,"Coffee, green",2024,,,absent_record,,,,,False,,,,left_only,11133143.040000001,,,absent_record
+144,01640,Sri Lanka,Cocoa beans,2024,1150.0,1150.0,valid,A,Official value,,t,False,5510,QCL,1150.0,both,5223195.6,0.02201717278211829,34,ranked
+144,01610,Sri Lanka,"Coffee, green",2024,5117.0,5117.0,valid,A,Official value,,t,False,5510,QCL,5117.0,both,11133143.040000001,0.04596186343438914,43,ranked
+740,01640,Suriname,Cocoa beans,2024,4.59,4.59,valid,E,Estimated value,,t,False,5510,QCL,4.59,both,5223195.6,8.78772374521069e-05,57,ranked
+740,01610,Suriname,"Coffee, green",2024,6.22,6.22,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,6.22,both,11133143.040000001,5.586921840177847e-05,76,ranked
+764,01640,Thailand,Cocoa beans,2024,122.6,122.6,valid,E,Estimated value,,t,False,5510,QCL,122.6,both,5223195.6,0.002347222072250176,52,ranked
+764,01610,Thailand,"Coffee, green",2024,16623.48,16623.48,valid,A,Official value,,t,False,5510,QCL,16623.48,both,11133143.040000001,0.1493152467391634,32,ranked
+626,01640,Timor-Leste,Cocoa beans,2024,177.11,177.11,valid,E,Estimated value,,t,False,5510,QCL,177.11,both,5223195.6,0.0033908360621225826,50,ranked
+626,01610,Timor-Leste,"Coffee, green",2024,9522.52,9522.52,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,9522.52,both,11133143.040000001,0.08553307871628675,34,ranked
+768,01640,Togo,Cocoa beans,2024,25000.0,25000.0,valid,X,Value from external organization,Unofficial figure,t,False,5510,QCL,25000.0,both,5223195.6,0.478634190915615,19,ranked
+768,01610,Togo,"Coffee, green",2024,21769.41,21769.41,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,21769.41,both,11133143.040000001,0.19553696491444703,30,ranked
+776,01640,Tonga,Cocoa beans,2024,,,missing_measurement,M,Missing value; data cannot exist,,t,False,5510,QCL,,both,5223195.6,,,missing_measurement
+776,01610,Tonga,"Coffee, green",2024,15.18,15.18,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,15.18,both,11133143.040000001,0.00013634963590659118,70,ranked
+780,01640,Trinidad and Tobago,Cocoa beans,2024,231.0,231.0,valid,A,Official value,,t,False,5510,QCL,231.0,both,5223195.6,0.0044225799240602826,44,ranked
+780,01610,Trinidad and Tobago,"Coffee, green",2024,757.86,757.86,valid,E,Estimated value,,t,False,5510,QCL,757.86,both,11133143.040000001,0.006807242099352385,54,ranked
+800,01640,Uganda,Cocoa beans,2024,55000.0,55000.0,valid,X,Value from external organization,Unofficial figure,t,False,5510,QCL,55000.0,both,5223195.6,1.0529952200143529,12,ranked
+800,01610,Uganda,"Coffee, green",2024,402000.0,402000.0,valid,X,Value from external organization,Unofficial figure,t,False,5510,QCL,402000.0,both,11133143.040000001,3.610840160372178,6,ranked
+834,01640,United Republic of Tanzania,Cocoa beans,2024,15000.0,15000.0,valid,X,Value from external organization,Unofficial figure,t,False,5510,QCL,15000.0,both,5223195.6,0.287180514549369,23,ranked
+834,01610,United Republic of Tanzania,"Coffee, green",2024,77417.0,77417.0,valid,A,Official value,,t,False,5510,QCL,77417.0,both,11133143.040000001,0.6953741609341615,16,ranked
+840,01610,United States of America,"Coffee, green",2024,3817.0,3817.0,valid,A,Official value,,t,False,5510,QCL,3817.0,both,11133143.040000001,0.034285017144628366,46,ranked
+548,01640,Vanuatu,Cocoa beans,2024,1500.0,1500.0,valid,X,Value from external organization,Unofficial figure,t,False,5510,QCL,1500.0,both,5223195.6,0.0287180514549369,31,ranked
+548,01610,Vanuatu,"Coffee, green",2024,13.43,13.43,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,13.43,both,11133143.040000001,0.00012063080436268246,73,ranked
+862,01640,Venezuela (Bolivarian Republic of),Cocoa beans,2024,29383.27,29383.27,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,29383.27,both,5223195.6,0.5625535065162025,17,ranked
+862,01610,Venezuela (Bolivarian Republic of),"Coffee, green",2024,58268.29,58268.29,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,58268.29,both,11133143.040000001,0.5233768199209268,21,ranked
+704,01640,Viet Nam,Cocoa beans,2024,1500.0,1500.0,valid,X,Value from external organization,Unofficial figure,t,False,5510,QCL,1500.0,both,5223195.6,0.0287180514549369,32,ranked
+704,01610,Viet Nam,"Coffee, green",2024,2015289.0,2015289.0,valid,A,Official value,,t,False,5510,QCL,2015289.0,both,11133143.040000001,18.10170760188131,2,ranked
+887,01610,Yemen,"Coffee, green",2024,26544.19,26544.19,valid,I,Value imputed by a receiving agency,,t,False,5510,QCL,26544.19,both,11133143.040000001,0.2384249434740039,27,ranked
+894,01610,Zambia,"Coffee, green",2024,8795.73,8795.73,valid,E,Estimated value,,t,False,5510,QCL,8795.73,both,11133143.040000001,0.07900491324325964,36,ranked
+716,01610,Zimbabwe,"Coffee, green",2024,572.0,572.0,valid,A,Official value,,t,False,5510,QCL,572.0,both,11133143.040000001,0.005137812367494741,58,ranked

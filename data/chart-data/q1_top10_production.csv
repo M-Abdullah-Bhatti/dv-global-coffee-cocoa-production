@@ -1,0 +1,21 @@
+crop,item_code,area,area_code,year,production_rank,production_t,production_share_pct,total_reported_t,flag,flag_description,note
+Cocoa beans,01640,Côte d'Ivoire,384,2024,1,1890442.0,36.19320708571588,5223195.6,A,Official value,
+Cocoa beans,01640,Indonesia,360,2024,2,632702.0,12.113312394427657,5223195.6,A,Official value,
+Cocoa beans,01640,Ghana,288,2024,3,530000.0,10.147044847411038,5223195.6,X,Value from external organization,Unofficial figure
+Cocoa beans,01640,Ecuador,218,2024,4,403698.83,7.728962514825216,5223195.6,A,Official value,
+Cocoa beans,01640,Nigeria,566,2024,5,350000.0,6.700878672818609,5223195.6,X,Value from external organization,Unofficial figure
+Cocoa beans,01640,Cameroon,120,2024,6,320000.0,6.126517643719872,5223195.6,X,Value from external organization,Unofficial figure
+Cocoa beans,01640,Brazil,076,2024,7,297509.0,5.695919180204548,5223195.6,A,Official value,
+Cocoa beans,01640,Peru,604,2024,8,157252.5,3.01065692427831,5223195.6,A,Official value,
+Cocoa beans,01640,Sierra Leone,694,2024,9,93749.6,1.7948705577865014,5223195.6,A,Official value,
+Cocoa beans,01640,Colombia,170,2024,10,67678.0,1.2957201909114797,5223195.6,A,Official value,
+"Coffee, green",01610,Brazil,076,2024,1,3387724.0,30.429178784718097,11133143.040000001,A,Official value,
+"Coffee, green",01610,Viet Nam,704,2024,2,2015289.0,18.10170760188131,11133143.040000001,A,Official value,
+"Coffee, green",01610,Colombia,170,2024,3,839846.69,7.543662081611051,11133143.040000001,A,Official value,
+"Coffee, green",01610,Indonesia,360,2024,4,807578.0,7.25381859460956,11133143.040000001,A,Official value,
+"Coffee, green",01610,Ethiopia,231,2024,5,575696.18,5.171012156509578,11133143.040000001,I,Value imputed by a receiving agency,
+"Coffee, green",01610,Uganda,800,2024,6,402000.0,3.610840160372178,11133143.040000001,X,Value from external organization,Unofficial figure
+"Coffee, green",01610,India,356,2024,7,363000.0,3.260534771679355,11133143.040000001,A,Official value,
+"Coffee, green",01610,Peru,604,2024,8,358993.78,3.2245501446463045,11133143.040000001,A,Official value,
+"Coffee, green",01610,Central African Republic,140,2024,9,324922.99,2.9185198540303667,11133143.040000001,I,Value imputed by a receiving agency,
+"Coffee, green",01610,Honduras,340,2024,10,324015.02,2.9103642954721254,11133143.040000001,A,Official value,
