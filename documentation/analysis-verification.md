@@ -18,13 +18,22 @@ This document records the checks carried out on the Q1–Q4 analysis before the 
 | Units             | Production in tonnes, harvested area in hectares, yield in t/ha                   |
 | Derived outputs   | 13 CSV files in [`data/chart-data/`](../data/chart-data/)                         |
 
-Two verification methods were used: **manual value checks** in Microsoft Excel, and **programmatic cross-checks** recorded in the notebook itself.
+Two verification methods were used: **independent recalculation in a spreadsheet**, recorded in [analysis-verification.xlsx](analysis-verification.xlsx), and **programmatic cross-checks** recorded in the notebook itself.
 
-## 2. Manual verification
+## 2. Independent verification in a spreadsheet
 
-I used Microsoft Excel to filter the FAOSTAT dataset and inspect selected values relevant to Q1–Q4. I compared the inspected values against the notebook outputs and found that they matched.
+Q1–Q4 were recalculated outside the analysis pipeline, in a separate spreadsheet tool, and the results recorded in [analysis-verification.xlsx](analysis-verification.xlsx). The workbook holds the cleaned dataset on a `Source` worksheet and one worksheet per research question. Every derived figure is a live spreadsheet formula over the source values, placed next to the corresponding notebook result for comparison.
 
-I did not retain a separate record of each manual calculation. These checks are therefore reported as **manual value checks** — confirmation that the notebook outputs correspond to values visible in the source data — and not as evidence that every result was independently recalculated.
+| Sheet | What was recalculated | Formula used | Outcome |
+| --- | --- | --- | --- |
+| Q1 | Leading producer share and CR5 for coffee in 2024, from the five largest producers and the 2024 coffee production total of 11,133,143.04 t | `=B2/B7*100`, `=SUM(B2:B6)/B7*100`, `=SUMIFS(…)` | Both agree with the notebook |
+| Q2 | 2000 and 2024 production totals and the percentage change, per crop, under **both** reporting strategies: all-available (main) and consistent group (sensitivity) | `=(E2-D2)/D2*100` | All four endpoint pairs and all four percentage changes agree with the notebook |
+| Q3 | Yield for all 20 selected producers, as production ÷ harvested area, plus one unit-conversion example (Brazil coffee 2024: 1,742.7 kg/ha ÷ 1,000) | `=D2/E2`, `=ABS(F2-G2)`, `=B25/1000` | 20 of 20 within the 0.001 t/ha tolerance; the converted value reproduces the notebook yield of 1.7427 t/ha exactly |
+| Q4 | Production and harvested-area percentage change for all 20 crop–producer pairs | `=(E2-D2)/D2*100`, `=(I2-H2)/H2*100` | 20 of 20 agree with the notebook |
+
+The recalculation is independent of the notebook in the sense that it uses a different tool and recomputes each figure from the cleaned source values rather than reusing any notebook output. It shares the same cleaned input, so it tests the derivation step, not the cleaning step; the cleaning step is covered separately by the traceability check in Section 3.
+
+Residual differences in Q3 are at the fifth decimal place or smaller (largest: 0.000048 t/ha) and arise because the notebook exports yields rounded to four decimal places.
 
 ## 3. Programmatic verification
 
@@ -59,12 +68,13 @@ Each check below is reproducible by re-executing the notebook. The audit outputs
 These checks establish **internal consistency and traceability**, not external accuracy. Specifically:
 
 1. Agreement with the raw dataset does not establish that the FAOSTAT source measurements are accurate, complete or comparable across countries, nor does it explain the causes of unusual values.
-2. The manual checks cover selected values, not the full dataset, and were not separately recorded.
-3. Q3 and Q4 checks cover 20 selected cases each, not every case in the dataset.
-4. Independent recalculation of selected derived results — recomputing a figure from the raw data by a separate route — has not been performed. Where it is carried out, it should be documented separately.
+2. The spreadsheet recalculation starts from the same cleaned dataset as the notebook. It therefore confirms the derivation of the results, but it cannot detect an error introduced during cleaning; that step is covered only by the traceability check in Section 3.
+3. Q1 covers the five largest coffee producers and the filtered total, not all 78 reporters. Q3 and Q4 cover 20 selected cases each, not every case in the dataset. Q2 is checked at the two endpoint years, not across all 25 years.
+4. Agreement between the two routes shows that the calculations are reproducible. It does not validate the analytical choices behind them — the inclusion criteria, the choice of 2024 as the comparison year, or the treatment of missing measurements — which are argued in [methodology.md](methodology.md) rather than verified here.
 
 ## 6. Evidence
 
+- [Independent verification workbook](analysis-verification.xlsx)
 - [Analysis methodology](methodology.md)
 - [Analysis findings](findings.md)
 - [Raw dataset](../data/raw/faostat_coffee_cocoa.csv)
@@ -80,6 +90,8 @@ These checks establish **internal consistency and traceability**, not external a
 
 AI assisted with the analysis methodology, notebook code, verification guidance and documentation. Relevant conversations are indexed in [AI conversation records](../ai-conversations/README.md). The actual assistance and verification activities are also declared in Appendix A.
 
+**How the verification workbook was prepared.** The workbook in Section 2 was assembled with AI assistance: the `Source` worksheet was populated from the cleaned CSV, and the Q1–Q4 worksheets were laid out with their comparison values and spreadsheet formulas in place. The arithmetic itself is carried out by the formulas stored in the file, which can be inspected and recalculated in any spreadsheet application, and the figures were checked against the exported notebook results. A reader cannot tell from the file alone which steps were typed by hand, so this preparation is declared here rather than implied to be unaided manual work.
+
 ## 8. Conclusion
 
-The manual value checks and programmatic cross-checks support the **consistency and traceability** of the Q1–Q4 analysis: derived results reconcile with the retained records, the retained records reconcile with the raw source, and the exported outputs reconcile with the notebook. The findings in [findings.md](findings.md) should be read with the limitations in Section 5 in mind.
+The spreadsheet recalculations and manual value checks, together with the programmatic cross-checks, support the **consistency and traceability** of the Q1–Q4 analysis: derived results reconcile with the retained records, the retained records reconcile with the raw source, and the exported outputs reconcile with the notebook. The findings in [findings.md](findings.md) should be read with the limitations in Section 5 in mind.
