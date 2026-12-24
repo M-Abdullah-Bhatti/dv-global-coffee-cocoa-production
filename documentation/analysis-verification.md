@@ -24,12 +24,12 @@ Two verification methods were used: **independent recalculation in a spreadsheet
 
 Q1–Q4 were recalculated outside the analysis pipeline, in a separate spreadsheet tool, and the results recorded in [analysis-verification.xlsx](analysis-verification.xlsx). The workbook holds the cleaned dataset on a `Source` worksheet and one worksheet per research question. Every derived figure is a live spreadsheet formula over the source values, placed next to the corresponding notebook result for comparison.
 
-| Sheet | What was recalculated | Formula used | Outcome |
-| --- | --- | --- | --- |
-| Q1 | Leading producer share and CR5 for coffee in 2024, from the five largest producers and the 2024 coffee production total of 11,133,143.04 t | `=B2/B7*100`, `=SUM(B2:B6)/B7*100`, `=SUMIFS(…)` | Both agree with the notebook |
-| Q2 | 2000 and 2024 production totals and the percentage change, per crop, under **both** reporting strategies: all-available (main) and consistent group (sensitivity) | `=(E2-D2)/D2*100` | All four endpoint pairs and all four percentage changes agree with the notebook |
-| Q3 | Yield for all 20 selected producers, as production ÷ harvested area, plus one unit-conversion example (Brazil coffee 2024: 1,742.7 kg/ha ÷ 1,000) | `=D2/E2`, `=ABS(F2-G2)`, `=B25/1000` | 20 of 20 within the 0.001 t/ha tolerance; the converted value reproduces the notebook yield of 1.7427 t/ha exactly |
-| Q4 | Production and harvested-area percentage change for all 20 crop–producer pairs | `=(E2-D2)/D2*100`, `=(I2-H2)/H2*100` | 20 of 20 agree with the notebook |
+| Sheet | What was recalculated                                                                                                                                             | Formula used                                     | Outcome                                                                                                            |
+| ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------ |
+| Q1    | Leading producer share and CR5 for coffee in 2024, from the five largest producers and the 2024 coffee production total of 11,133,143.04 t                        | `=B2/B7*100`, `=SUM(B2:B6)/B7*100`, `=SUMIFS(…)` | Both agree with the notebook                                                                                       |
+| Q2    | 2000 and 2024 production totals and the percentage change, per crop, under **both** reporting strategies: all-available (main) and consistent group (sensitivity) | `=(E2-D2)/D2*100`                                | All four endpoint pairs and all four percentage changes agree with the notebook                                    |
+| Q3    | Yield for all 20 selected producers, as production ÷ harvested area, plus one unit-conversion example (Brazil coffee 2024: 1,742.7 kg/ha ÷ 1,000)                 | `=D2/E2`, `=ABS(F2-G2)`, `=B25/1000`             | 20 of 20 within the 0.001 t/ha tolerance; the converted value reproduces the notebook yield of 1.7427 t/ha exactly |
+| Q4    | Production and harvested-area percentage change for all 20 crop–producer pairs                                                                                    | `=(E2-D2)/D2*100`, `=(I2-H2)/H2*100`             | 20 of 20 agree with the notebook                                                                                   |
 
 The recalculation is independent of the notebook in the sense that it uses a different tool and recomputes each figure from the cleaned source values rather than reusing any notebook output. It shares the same cleaned input, so it tests the derivation step, not the cleaning step; the cleaning step is covered separately by the traceability check in Section 3.
 
@@ -45,6 +45,19 @@ Each check below is reproducible by re-executing the notebook. The audit outputs
 | Q2       | Annual totals, 2000→2024 endpoint changes, and membership of the consistent reporting groups       | Totals reconcile; group membership stable across all years               | Matched                   | [q2_coverage_audit.csv](../data/chart-data/q2_coverage_audit.csv), [q2_reporting_membership.csv](../data/chart-data/q2_reporting_membership.csv) |
 | Q3       | 20 selected yields recomputed as production ÷ harvested area                                       | Absolute difference ≤ 0.001 t/ha                                         | 20 of 20 within tolerance | [q3_yield_audit.csv](../data/chart-data/q3_yield_audit.csv)                                                                                      |
 | Q4       | 20 selected crop–producer pairs tested against the inclusion criteria; endpoint changes recomputed | All pairs satisfy criteria; changes reconcile                            | 20 of 20 met criteria     | [q4_endpoint_audit.csv](../data/chart-data/q4_endpoint_audit.csv)                                                                                |
+
+### Worked traceability example: Brazil coffee production, 2024
+
+One value was followed by hand through every stage of the pipeline, as required by the project roadmap. Brazil's 2024 green coffee production was chosen because it is the single largest figure in the analysis and drives both the Q1 leading-producer share and the Q2 coffee endpoint.
+
+| Stage                       | File                                                                  | Location        |                       Value | Flag                 |
+| --------------------------- | --------------------------------------------------------------------- | --------------- | --------------------------: | -------------------- |
+| 1. Raw CSV                  | [faostat_coffee_cocoa.csv](../data/raw/faostat_coffee_cocoa.csv)      | line 1696       |                   3387724 t | `A` — Official value |
+| 2. Cleaned CSV              | [coffee_cocoa_cleaned.csv](../data/cleaned/coffee_cocoa_cleaned.csv)  | line 701        |                 3387724.0 t | `A`                  |
+| 3. Chart-ready CSV          | [q1_top10_production.csv](../data/chart-data/q1_top10_production.csv) | line 12, rank 1 | 3387724.0 t, 30.4292% share | `A`                  |
+| 4. Spreadsheet verification | [analysis-verification.xlsx](analysis-verification.xlsx)              | `Q1!B2`         |                 3387724.0 t | —                    |
+
+The value is unchanged at every stage; cleaning altered only its numeric formatting, and the quality flag is preserved from the raw file into the chart-ready export. The share of 30.4292% at stage 3 is reproduced at stage 4 by `=B2/B7*100` from the spreadsheet's own total. For reference, the SHA-256 hashes of the two inputs at the time of this check were `a1edc8b7…5817ed` (raw) and `3c15cc2b…4903cb` (cleaned).
 
 ### Traceability and integrity checks
 
@@ -62,6 +75,51 @@ Each check below is reproducible by re-executing the notebook. The audit outputs
   production trends to changes in reporting coverage.
 - **Aggregate exclusion:** the overlapping China aggregate was excluded during cleaning to avoid double-counting.
 - **Unusual observations:** the Central African Republic shows large changes in both coffee production and harvested area. These values agree with the raw dataset and so pass traceability, but they are flagged for careful interpretation in the findings rather than treated as established trends.
+
+### Review of unusual Central African Republic observations
+
+Filtering the `Source` worksheet to Central African Republic, coffee, production and harvested area across all years shows that the large movements coincide with changes in the measurement flag rather than with a steady reported trend:
+
+| Year | Harvested area (ha) | Production (t) | Flag                                      |
+| ---- | ------------------: | -------------: | ----------------------------------------- |
+| 2000 |              23,506 |         12,900 | `I` area / `A` production                 |
+| 2016 |              44,000 |         10,120 | `A` — Official value                      |
+| 2017 |              44,617 |       9,989.67 | `E` — Estimated value                     |
+| 2018 |             298,752 |      89,979.42 | `I` — Value imputed by a receiving agency |
+| 2019 |             622,257 |     202,752.73 | `I` — Value imputed by a receiving agency |
+| 2023 |             783,944 |        316,108 | `A` — Official value                      |
+| 2024 |             943,748 |     324,922.99 | `I` — Value imputed by a receiving agency |
+
+The step occurs between 2017 and 2018, where harvested area rises by a factor of about 6.7 and production by about 9, and the flag moves from `E` (estimated) to `I` (imputed by a receiving agency). Across the entity's 50 coffee records, 18 are official, 16 imputed, 9 estimated and 7 from an external organization. An imputed value is produced by the receiving agency rather than reported by the national statistical office, and it is not equivalent to a directly reported official measurement. The 2024 values that place this entity ninth in the coffee ranking are imputed.
+
+The magnitude of the change is therefore an artefact of how the figures were produced at least as much as a description of what happened on the ground, and the 2000–2024 change of +2,418.8% in production should not be read as a measured growth rate. This review does not establish why the imputation basis changed; it establishes only that the discontinuity aligns with a change in measurement provenance.
+
+### Review of annual production fluctuations
+
+For each fluctuation named in the findings, the year-on-year change was decomposed by reporting entity and checked against reporting coverage and flags.
+
+| Change           |         Total movement | Largest contributors                                                                | Coverage change?               |
+| ---------------- | ---------------------: | ----------------------------------------------------------------------------------- | ------------------------------ |
+| Coffee 2002→2003 |   −889,413 t (−11.22%) | Brazil −623,450 t (70%), Burundi −146,500 t; both `A`                               | No — 79 entities in both years |
+| Coffee 2003→2004 |   +823,805 t (+11.70%) | Brazil +478,636 t (58%), Burundi +168,827 t                                         | No — 79 entities in both years |
+| Coffee 2017→2018 | +1,238,404 t (+12.91%) | Brazil +868,221 t (70%); CAR +79,990 t with flag `E`→`I`                            | No — 78 entities in both years |
+| Coffee 2018→2019 |    −266,581 t (−2.46%) | Brazil −540,984 t, partly offset by CAR +112,773 t (imputed) and Colombia +71,700 t | No — 78 entities in both years |
+| Coffee 2020→2021 |    −667,021 t (−5.94%) | Brazil −720,138 t, Colombia −273,060 t; both `A`                                    | No — 78 entities in both years |
+| Cocoa 2022→2023  |    −499,420 t (−8.88%) | Côte d'Ivoire −536,550 t (107% of the movement), flag `A`                           | No — 58 entities in both years |
+
+Three observations follow. First, **no fluctuation is explained by a change in reporting coverage**: the number of reporting entities is identical in both years of every transition examined, so none of these movements is an artefact of entities entering or leaving the dataset. Second, **each movement is concentrated in one or two entities** carrying official (`A`) flags, so the swings are present in the reported measurements themselves. Brazil alone accounts for 58–70% of the coffee movements, and Côte d'Ivoire for more than the whole of the cocoa 2023 decline, the remainder being partly offset by increases elsewhere. Third, **the 2018 and 2019 coffee figures are partly affected by imputation**, through the Central African Republic records described above, though the dominant contributor in both years is Brazil.
+
+The alternating pattern in the early coffee years is concentrated in Brazil, which is consistent with the alternate-bearing cycle known in coffee cultivation. **This dataset does not establish that cause**, and FAOSTAT's documentation for the QCL domain describes flags and compilation procedures rather than the agronomic or economic reasons behind individual national figures. No documented reporting change was found that would account for any of the six movements. The honest conclusion is that the fluctuations are real features of the reported series rather than coverage artefacts, and that their causes are not established by this analysis.
+
+### Review of geographical comparability
+
+The geographical inventory was re-checked against the raw file. The raw dataset contains 89 entities and the cleaned dataset 87. Two were removed in cleaning: the **China aggregate**, which overlaps `China, mainland` and `China, Taiwan Province of` (both retained, so no double-counting), and **Ethiopia PDR**, a historical entity superseded by Ethiopia.
+
+A search of the remaining 87 names found **no world, continental, regional, economic or income-group aggregates**, so the production totals sum reporting entities only and are not inflated by aggregates.
+
+The remaining entities are not a uniform class of sovereign states. They include territories and dependencies alongside independent countries — Cook Islands, French Polynesia, Guadeloupe, Martinique, New Caledonia, Puerto Rico, Saint Lucia, Saint Vincent and the Grenadines and Samoa are all present. These are small producers and do not affect the rankings, but "87 geographical entities" should not be read as "87 countries", and counts of reporting entities in this analysis are counts of FAOSTAT reporting units.
+
+Two comparability limitations remain unresolved. Entities differ in statistical capacity, so an official value from one does not carry the same evidential weight as an official value from another; and national boundaries and reporting arrangements changed during 2000–2024, which the dataset records only through entity membership and flags. Neither is correctable within this dataset, and both are carried into the limitations in Section 5.
 
 ## 5. Limitations
 
