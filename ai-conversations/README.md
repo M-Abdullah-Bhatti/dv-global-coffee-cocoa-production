@@ -12,6 +12,7 @@ This directory provides an index of the AI conversations used during the project
 | Step 0 — Project initialization             | 00 — Project Setup and Learning Agreement | Project feasibility, research question selection and review of the Personal Learning Agreement                                     | [View conversation](https://chatgpt.com/share/6b29a16b-faac-83eb-a971-ed0cc9efe551) |
 | Step 1 — Find and explore (Roadmap Step 02) | 01 — Find and Explore FAOSTAT Data        | Dataset source and licence verification, metadata review and preliminary data exploration                                          | [View conversation](https://chatgpt.com/share/6b2b033c-cca4-83ed-839a-6ff53585d0e6) |
 | Step 2 — Clean and assess (Roadmap Step 03) | 02 — Clean and Assess FAOSTAT Data        | Data cleaning plan, implementation of the eight cleaning checks, cleaning log, dataset validation and reproducibility (Exercise 4) | [View conversation](https://chatgpt.com/share/6b2c4f1a-640c-83ed-b144-4e46cdc37af5) |
+| Step 3 — Analyze (Roadmap Step 04)          | 03 — Analyze FAOSTAT Data                 | Analysis methodology for Q1–Q4, notebook implementation, chart-ready data exports, verification checks and findings documentation  | [View conversation](https://chatgpt.com/share/6b2d1f95-30bc-83eb-bb94-7ca2a15559cc) |
 
 ## Record Keeping
 
