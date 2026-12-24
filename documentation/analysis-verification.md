@@ -22,7 +22,7 @@ Two verification methods were used: **independent recalculation in a spreadsheet
 
 ## 2. Independent verification in a spreadsheet
 
-Q1–Q4 were recalculated outside the analysis pipeline, in a separate spreadsheet tool, and the results recorded in [analysis-verification.xlsx](analysis-verification.xlsx). The workbook holds the cleaned dataset on a `Source` worksheet and one worksheet per research question. Every derived figure is a live spreadsheet formula over the source values, placed next to the corresponding notebook result for comparison.
+Q1–Q4 were recalculated outside the analysis pipeline, in a separate spreadsheet tool, and the results recorded in [analysis-verification.xlsx](analysis-verification.xlsx). The workbook holds the cleaned dataset on a `Source` worksheet and one worksheet per research question. The workbook contains spreadsheet formulas for production shares, concentration ratios, percentage changes, yield calculations and unit conversion. Some source measurements and endpoint totals are stored as numerical inputs rather than linked directly to the Source worksheet.
 
 | Sheet | What was recalculated                                                                                                                                             | Formula used                                     | Outcome                                                                                                            |
 | ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------ |
@@ -78,7 +78,7 @@ The value is unchanged at every stage; cleaning altered only its numeric formatt
 
 ### Review of unusual Central African Republic observations
 
-Filtering the `Source` worksheet to Central African Republic, coffee, production and harvested area across all years shows that the large movements coincide with changes in the measurement flag rather than with a steady reported trend:
+The `Source` worksheet shows the following coffee production and harvested area records for the Central African Republic.
 
 | Year | Harvested area (ha) | Production (t) | Flag                                      |
 | ---- | ------------------: | -------------: | ----------------------------------------- |
@@ -92,22 +92,24 @@ Filtering the `Source` worksheet to Central African Republic, coffee, production
 
 The step occurs between 2017 and 2018, where harvested area rises by a factor of about 6.7 and production by about 9, and the flag moves from `E` (estimated) to `I` (imputed by a receiving agency). Across the entity's 50 coffee records, 18 are official, 16 imputed, 9 estimated and 7 from an external organization. An imputed value is produced by the receiving agency rather than reported by the national statistical office, and it is not equivalent to a directly reported official measurement. The 2024 values that place this entity ninth in the coffee ranking are imputed.
 
-The magnitude of the change is therefore an artefact of how the figures were produced at least as much as a description of what happened on the ground, and the 2000–2024 change of +2,418.8% in production should not be read as a measured growth rate. This review does not establish why the imputation basis changed; it establishes only that the discontinuity aligns with a change in measurement provenance.
+The change in flags coincides with the 2017–2018 jump. These records cannot establish its cause or quantify how much the measurement methods affected the reported increase. Both 2024 values and the 2000 harvested area are imputed, so the magnitude of the underlying changes is uncertain. Q4 retains the reported 2000–2024 increases in production (+2,418.8%) and harvested area (+3,914.9%) and counts this pair among the 17 of 20 comparisons in which both rose.
 
 ### Review of annual production fluctuations
 
-For each fluctuation named in the findings, the year-on-year change was decomposed by reporting entity and checked against reporting coverage and flags.
+The primary AI review reported identical reporting membership within each of the six year pairs. A separate AI check used the [cleaned data](../data/cleaned/coffee_cocoa_cleaned.csv) to compare the sets of `Area Code (M49)` values with numeric production records for each crop and year. Both set differences were empty for every pair. No reporting entity entered or left during any of these transitions. Equal counts alone would not rule out one entity replacing another.
 
-| Change           |         Total movement | Largest contributors                                                                | Coverage change?               |
+| Change           |         Total movement | Largest contributors                                                                | Reporting entities               |
 | ---------------- | ---------------------: | ----------------------------------------------------------------------------------- | ------------------------------ |
-| Coffee 2002→2003 |   −889,413 t (−11.22%) | Brazil −623,450 t (70%), Burundi −146,500 t; both `A`                               | No — 79 entities in both years |
-| Coffee 2003→2004 |   +823,805 t (+11.70%) | Brazil +478,636 t (58%), Burundi +168,827 t                                         | No — 79 entities in both years |
-| Coffee 2017→2018 | +1,238,404 t (+12.91%) | Brazil +868,221 t (70%); CAR +79,990 t with flag `E`→`I`                            | No — 78 entities in both years |
-| Coffee 2018→2019 |    −266,581 t (−2.46%) | Brazil −540,984 t, partly offset by CAR +112,773 t (imputed) and Colombia +71,700 t | No — 78 entities in both years |
-| Coffee 2020→2021 |    −667,021 t (−5.94%) | Brazil −720,138 t, Colombia −273,060 t; both `A`                                    | No — 78 entities in both years |
-| Cocoa 2022→2023  |    −499,420 t (−8.88%) | Côte d'Ivoire −536,550 t (107% of the movement), flag `A`                           | No — 58 entities in both years |
+| Coffee 2002→2003 |   −889,413 t (−11.22%) | Brazil −623,450 t (70%), Burundi −146,500 t; both `A`                               | 79 matched, 0 added, 0 lost |
+| Coffee 2003→2004 |   +823,805 t (+11.70%) | Brazil +478,636 t (58%), Burundi +168,827 t                                         | 79 matched, 0 added, 0 lost |
+| Coffee 2017→2018 | +1,238,404 t (+12.91%) | Brazil +868,221 t (70%); CAR +79,990 t with flag `E`→`I`                            | 78 matched, 0 added, 0 lost |
+| Coffee 2018→2019 |    −266,581 t (−2.46%) | Brazil −540,984 t, partly offset by CAR +112,773 t (imputed) and Colombia +71,700 t | 78 matched, 0 added, 0 lost |
+| Coffee 2020→2021 |    −667,021 t (−5.94%) | Brazil −720,138 t, Colombia −273,060 t; both `A`                                    | 78 matched, 0 added, 0 lost |
+| Cocoa 2022→2023  |    −499,420 t (−8.88%) | Côte d'Ivoire −536,550 t (107% of the movement), flag `A`                           | 58 matched, 0 added, 0 lost |
 
-Three observations follow. First, **no fluctuation is explained by a change in reporting coverage**: the number of reporting entities is identical in both years of every transition examined, so none of these movements is an artefact of entities entering or leaving the dataset. Second, **each movement is concentrated in one or two entities** carrying official (`A`) flags, so the swings are present in the reported measurements themselves. Brazil alone accounts for 58–70% of the coffee movements, and Côte d'Ivoire for more than the whole of the cocoa 2023 decline, the remainder being partly offset by increases elsewhere. Third, **the 2018 and 2019 coffee figures are partly affected by imputation**, through the Central African Republic records described above, though the dominant contributor in both years is Brazil.
+Brazil was the largest contributor to each of the five coffee movements. Its share of the net change was 70% in 2002–2003, 58% in 2003–2004 and 70% in 2017–2018. In 2018–2019 and 2020–2021, Brazil's decline exceeded the net coffee decline because gains elsewhere offset part of it. The same pattern applies to Côte d'Ivoire's contribution to the 2022–2023 cocoa decline.
+
+The 2018 and 2019 coffee totals include imputed values for the Central African Republic, as discussed above.
 
 The alternating pattern in the early coffee years is concentrated in Brazil, which is consistent with the alternate-bearing cycle known in coffee cultivation. **This dataset does not establish that cause**, and FAOSTAT's documentation for the QCL domain describes flags and compilation procedures rather than the agronomic or economic reasons behind individual national figures. No documented reporting change was found that would account for any of the six movements. The honest conclusion is that the fluctuations are real features of the reported series rather than coverage artefacts, and that their causes are not established by this analysis.
 
