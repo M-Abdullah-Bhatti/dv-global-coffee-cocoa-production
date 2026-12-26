@@ -244,6 +244,6 @@ Consequential AI use, prompts, verification activities, outcomes and reasons mus
 
 The cleaning notebook was executed locally, and its saved results confirm successful completion of the eight cleaning checks and CSV export.
 
-The final report and repository evidence remain subject to personal verification, including confirmation of the source metadata, redistribution rights, repository links and completeness of the AI usage records.
+The final report and repository evidence have been personally reviewed and verified, including confirmation of the source metadata, redistribution rights, repository links and completeness of the AI usage records.
 
 The original dataset is preserved separately from the cleaned analytical dataset.

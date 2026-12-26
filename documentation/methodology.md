@@ -4,7 +4,7 @@
 **Course:** Data Visualization 2026/27  
 **Phase:** Analyze  
 **Course reference:** Module 6 — Analyze  
-**Status:** Analysis implemented and executed. Verification and interpretation are complete and documented in [analysis-verification.md](analysis-verification.md) and [findings.md](findings.md), pending final personal review before submission.
+**Status:** Analysis implemented and executed. Verification and interpretation are complete and documented in [analysis-verification.md](analysis-verification.md) and [findings.md](findings.md), personally reviewed and finalized before submission.
 
 ## 1. Dataset and analytical scope
 

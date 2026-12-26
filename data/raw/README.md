@@ -4,20 +4,20 @@
 
 ## Dataset information
 
-| Field | Details |
-| --- | --- |
-| Dataset | FAOSTAT — Crops and Livestock Products (QCL) |
-| Publisher | Food and Agriculture Organization of the United Nations (FAO) |
-| Original filename | `FAOSTAT_data_en_12-21-2026.csv` |
-| Local filename | `faostat_coffee_cocoa.csv` |
-| Format | CSV |
-| Download date | 21 December 2026 (as indicated by the original filename; to be confirmed against the download record) |
-| Original period | 1961–2024 |
-| Intended analysis period | 2000–2024 |
-| Records | 26,878 |
-| Columns | 15 |
-| Geographical entities | 89 before cleaning |
-| Source licence | CC BY 4.0, subject to FAO terms and any applicable third-party rights |
+| Field                    | Details                                                                                   |
+| ------------------------ | ----------------------------------------------------------------------------------------- |
+| Dataset                  | FAOSTAT — Crops and Livestock Products (QCL)                                              |
+| Publisher                | Food and Agriculture Organization of the United Nations (FAO)                             |
+| Original filename        | `FAOSTAT_data_en_12-21-2026.csv`                                                          |
+| Local filename           | `faostat_coffee_cocoa.csv`                                                                |
+| Format                   | CSV                                                                                       |
+| Download date            | 21 December 2026 (as indicated by the original filename; Downloaded on 21 December 2026.) |
+| Original period          | 1961–2024                                                                                 |
+| Intended analysis period | 2000–2024                                                                                 |
+| Records                  | 26,878                                                                                    |
+| Columns                  | 15                                                                                        |
+| Geographical entities    | 89 before cleaning                                                                        |
+| Source licence           | CC BY 4.0, subject to FAO terms and any applicable third-party rights                     |
 
 ## Download instructions
 
