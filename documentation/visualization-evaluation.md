@@ -29,9 +29,21 @@ Each paired design applies to both coffee and cocoa. The log splits Q1-A and its
 
 **Q4 · Comparing changes.** Both tools showed how the extreme coffee observation for the Central African Republic compressed the other points. Matplotlib’s second panel enlarges the other 19 observations while keeping the full distribution visible in the full-range panel. The zoom repeats observations. Its points should never be added to the full-panel count. The comparison covers 2000–2024 changes for the leading producers in 2024 and cannot establish causation.
 
+## Final visualizations
+
+The five selected designs produced seven PNGs. Q1 production and Q3 yield each use a separate chart per crop.
+
+| Final charts | Refinements |
+| --- | --- |
+| Q1 · [Coffee production](../visualizations/final/q1-coffee-production.png) and [cocoa production](../visualizations/final/q1-cocoa-production.png) | The ranked bars retain equal plotting widths and a shared 0–3,500,000 tonne scale. Six country labels now identify imputed (I) or external-source (X) values. Footnotes explain both flags. |
+| Q1 · [Production concentration](../visualizations/final/q1-production-concentration.png) | All four shares now use two decimal places. The note explains that each crop has its own reported total and that the underlying data include imputed and external-source values. |
+| Q2 · [Production trends](../visualizations/final/q2-production-trends.png) | The title identifies the series as reported production. Direct labels and solid and dashed lines distinguish the crops. The note explains changing coverage and the consistent-group sensitivity check. |
+| Q3 · [Coffee yield](../visualizations/final/q3-coffee-yield.png) and [cocoa yield](../visualizations/final/q3-cocoa-yield.png) | Both dot plots retain production-rank order and a common 0–3.2 t/ha scale. Asterisks identify estimated yields, with a footnote explaining flag E. |
+| Q4 · [Harvested area and production change](../visualizations/final/q4-area-production-change.png) | The full view identifies the imputed measurements for the Central African Republic. The zoom labels Ecuador, Peru and Sierra Leone. A new note explains that endpoint measurements include estimates, imputations and external sources. |
+
 ## Validation evidence
 
-The following results come from saved outputs and assertions in the [executed visualization notebook](../notebooks/04-visualizations.ipynb). The notebook was not rerun for this documentation update. It reported unchanged input CSVs for all four sections.
+The experimental results below come from saved outputs and assertions in the [executed visualization notebook](../notebooks/04-visualizations.ipynb). The notebook was not rerun for this documentation update. It reported unchanged input CSVs for all four sections.
 
 | Section | Checks that passed |
 | --- | --- |
@@ -40,16 +52,56 @@ The following results come from saved outputs and assertions in the [executed vi
 | Q3 | All 20 producers and ranks matched Q1. Measurement flags, bar and dot positions, two-decimal labels, production-rank order and text bounds passed checks across four exports. |
 | Q4 | Recalculated percentage changes and plotted coordinates matched the input. Both full views retained all 20 points. The zoom retained 19, including all three negative area changes. Text bounds, PNG dimensions and 300 DPI metadata passed checks. |
 
-AI assisted with Matplotlib notebook implementation, design guidance, export comparisons and this documentation update. The author personally created the four handwritten sketches, configured and exported the Datawrapper charts, executed the AI-assisted notebook locally and confirmed the final visualization decisions. Independent personal verification of every value is undocumented. The notebook checks apply to Matplotlib. The Datawrapper evidence comes from AI-assisted export reviews, including a Q1 concentration label check and a Q2 trend comparison. No point-by-point Datawrapper Q2 check was recorded.
+### Final notebook run
+
+The saved outputs for cells 45–55 report that all final checks passed. Q1 checks covered bar values, labels, flags, scales and matching plot widths. Q3 checks covered producer selection and ranks against Q1, dot positions, labels and estimate markers. Q4 checks confirmed 20 observations in the full panel and 19 in the zoom, including all three negative area changes in both views. The notebook also checked axis limits, reference lines and annotations.
+
+The notebook confirmed the five expected Matplotlib PNGs at 300 DPI. SHA-256 comparisons showed that the three input CSVs, all 17 experimental exports and both final Datawrapper PNGs were unchanged during the run. For Datawrapper, these checks establish file integrity only.
+
+### AI assistance and personal verification
+
+AI assisted with Matplotlib notebook implementation, design guidance, export comparisons, final refinements and this documentation update. See the [visualization conversation record](../ai-conversations/README.md). The author personally created the four handwritten sketches, configured and exported the Datawrapper charts, executed the AI-assisted notebook locally and confirmed the final visualization decisions. The AI-assisted review of experimental Datawrapper exports covered Q1 concentration labels and Q2 trends. The author’s separate checks of the final charts are recorded under [Personal visualization verification](#personal-visualization-verification).
 
 Editable Datawrapper chart links and the Datawrapper software version are missing from the repository, limiting reproducibility.
 
 ## Accessibility and remaining work
 
 - Preserve equal display widths for paired charts when placing them in the final layout. Retain the Q3 asterisks and explanatory footnote for estimates.
-- Add percentage signs and consistent decimal precision to Q1-B. Check Q2’s light grey axis labels and Q4’s 8-point annotations at the intended display size.
+- Q1-B still omits percentage signs from the share labels. Check Q2’s light grey axis labels and Q4’s 8-point annotations at the intended display size.
 - Preserve Q2 line styles and Q4 marker shapes so colour is never the only crop identifier. Formal contrast and colour-vision checks remain undocumented. Supply text alternatives and accessible data tables when publishing the PNGs.
 
 ## Lessons learned
 
 Compare the physical scales of paired exports before judging differences by eye. Reproducing a chart in a second tool helped isolate the source of a problem. Fixed widths resolved the bar comparison, while the scatter plot needed a change in design. Keep the full view beside a clearly labelled zoom so readers can see which observations fall outside it.
+
+## Online visualization tool assessment
+
+**Tool:** Datawrapper<br>
+**Review date:** 2026-12-26 (AI-assisted review of public documentation)<br>
+**Plan used:** Free (confirmed by the author)
+
+- The uploaded data consists of publicly available FAOSTAT country-level agricultural statistics and contains no personal or confidential information.
+- [Data Sources and Licences](sources-and-licences.md) documents the reuse conditions.
+- Datawrapper stores uploaded chart data and retains created visualizations even when an account becomes inactive.
+- Before publication, charts are private by default and visible to the creator and their team.
+- The Free plan includes PNG export, which the author used for this project.
+
+### Sources
+
+- [Datawrapper privacy policy](https://www.datawrapper.de/privacy)
+- [Datawrapper pricing and plan FAQ](https://www.datawrapper.de/pricing)
+- [How to download your chart as a PNG](https://www.datawrapper.de/docs/how-to-download-your-chart-as-a-png)
+
+## Personal visualization verification
+
+**Date:** 2026-12-26<br>
+**Tool:** Microsoft Excel and visual inspection
+
+The [analysis verification workbook](analysis-verification.xlsx) covers the earlier analysis. The author confirmed completing the following checks on the final charts separately from the automated notebook validation.
+
+| Question | Verification scope | Personal outcome |
+|----------|--------------------|------------------|
+| Q1 | Production rankings, values, shares and flags | Checked. No discrepancies reported. |
+| Q2 | Comparison of all 50 annual observations | Checked. No discrepancies reported. |
+| Q3 | Yield values, ordering and estimated flags | Checked. No discrepancies reported. |
+| Q4 | Scatter coordinates and zoom membership | Checked. No discrepancies reported. |
