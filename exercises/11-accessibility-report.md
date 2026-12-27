@@ -9,21 +9,21 @@
 
 - Colour contrast: [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/).
 - Colour vision deficiency: [Coblis — Color Blindness Simulator](https://www.color-blindness.com/coblis-color-blindness-simulator/).
-- Visual inspection of the submitted simulation screenshots for distinguishability of marks, labels, legends and non-colour encodings.
-- Alternative text prepared for the seven charts, to be added manually in PowerPoint.
+- Manual visual inspection of simulated charts to assess the distinguishability of marks, labels, legends and non-colour encodings.
+- Preparation of alternative text for all seven final visualizations.
 
 ## 2. Colour contrast
 
 The six foreground colours below were tested against an opaque white background (#FFFFFF). The WCAG AA thresholds used were 4.5:1 for normal text and 3:1 for large text and essential graphical objects.
 
-| Colour | Hex | Contrast | AA normal text | AA large text | 3:1 graphical threshold against white |
-|---|---|---:|---|---|---|
-| Coffee brown | #926343 | 5.13:1 | Pass | Pass | Pass |
-| Cocoa teal | #388A83 | 4.09:1 | Fail | Pass | Pass |
-| Dark grey | #222222 | 15.90:1 | Pass | Pass | Pass |
-| Grey | #444444 | 9.73:1 | Pass | Pass | Pass |
-| Medium grey | #555555 | 7.45:1 | Pass | Pass | Pass |
-| Light grey | #777777 | 4.47:1 | Fail | Pass | Pass |
+| Colour       | Hex     | Contrast | AA normal text | AA large text | 3:1 graphical threshold against white |
+| ------------ | ------- | -------: | -------------- | ------------- | ------------------------------------- |
+| Coffee brown | #926343 |   5.13:1 | Pass           | Pass          | Pass                                  |
+| Cocoa teal   | #388A83 |   4.09:1 | Fail           | Pass          | Pass                                  |
+| Dark grey    | #222222 |  15.90:1 | Pass           | Pass          | Pass                                  |
+| Grey         | #444444 |   9.73:1 | Pass           | Pass          | Pass                                  |
+| Medium grey  | #555555 |   7.45:1 | Pass           | Pass          | Pass                                  |
+| Light grey   | #777777 |   4.47:1 | Fail           | Pass          | Pass                                  |
 
 Four of the six combinations pass the normal-text AA threshold. All six pass the 3:1 threshold against white.
 
@@ -33,17 +33,17 @@ Four of the six combinations pass the normal-text AA threshold. All six pass the
 
 All seven final chart exports were examined under four Coblis simulation modes. Monochromacy/Achromatopsia was used for the grayscale view.
 
-| Final visualization | Protanopia | Deuteranopia | Tritanopia | Grayscale |
-|---|---|---|---|---|
-| Q1 — Coffee production | Pass | Pass | Pass | Pass |
-| Q1 — Cocoa production | Pass | Pass | Pass | Pass |
-| Q1 — Production concentration | Pass | Pass | Pass | Pass |
-| Q2 — Production trends | Pass | Pass | Pass | Pass |
-| Q3 — Coffee yield | Pass | Pass | Pass | Pass |
-| Q3 — Cocoa yield | Pass | Pass | Pass | Pass |
-| Q4 — Harvested area and production changes | Pass | Pass | Pass | Pass |
+| Final visualization                        | Protanopia | Deuteranopia | Tritanopia | Grayscale |
+| ------------------------------------------ | ---------- | ------------ | ---------- | --------- |
+| Q1 — Coffee production                     | Pass       | Pass         | Pass       | Pass      |
+| Q1 — Cocoa production                      | Pass       | Pass         | Pass       | Pass      |
+| Q1 — Production concentration              | Pass       | Pass         | Pass       | Pass      |
+| Q2 — Production trends                     | Pass       | Pass         | Pass       | Pass      |
+| Q3 — Coffee yield                          | Pass       | Pass         | Pass       | Pass      |
+| Q3 — Cocoa yield                           | Pass       | Pass         | Pass       | Pass      |
+| Q4 — Harvested area and production changes | Pass       | Pass         | Pass       | Pass      |
 
-**Result:** 28 of 28 unique visual simulations passed the colour-discrimination review. One duplicate screenshot was excluded.
+**Result:** All 28 colour vision deficiency simulations passed the colour-discrimination review.
 
 ### Observations
 
@@ -112,7 +112,3 @@ Two-panel scatter plot comparing percentage changes in harvested area and produc
 The seven visualizations passed all 28 colour vision deficiency simulations. The contrast assessment identified two colour combinations that do not pass AA for normal text, although both meet the 3:1 threshold against white. The chart designs can be retained, subject to checking actual small-text colours and final presentation readability. Alternative text is prepared but must be inserted and checked in PowerPoint.
 
 These findings are a targeted visual accessibility assessment; they are not a certification of complete WCAG compliance or a substitute for testing with assistive technology or users.
-
-## 7. Evidence
-
-Retain the six WebAIM contrast screenshots and the 28 unique Coblis simulation screenshots with the project evidence. If the screenshots are added to the repository, record their actual paths here. Do not count the duplicate screenshot as an additional test.
